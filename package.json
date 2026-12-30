@@ -1,0 +1,8 @@
+{
+  "name": "ticket-alert",
+  "private": true,
+  "type": "module",
+  "scripts": { "start": "node watcher.js", "once": "node watcher.js --once" },
+  "engines": { "node": ">=20" },
+  "dependencies": { "firebase-admin": "^12.7.0" }
+}
